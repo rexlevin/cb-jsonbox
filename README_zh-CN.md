@@ -46,7 +46,7 @@ JSONBox 面向所有需要频繁与 JSON 打交道的开发者，解决以下痛
 
 Canbox 是一个轻量级的桌面工具集平台，用户可以在 Canbox 中安装并使用各种「小应用」，丰富电脑桌面工作流。
 
-> 了解更多：[https://rexlevin.github.io/canbox-pages/](https://rexlevin.github.io/canbox-pages/)
+> 了解更多：[https://canbox-io.github.io/canbox-pages/](https://canbox-io.github.io/canbox-pages/)
 
 - **轻量小巧** —— 单个小应用体积小，按需安装。
 - **即装即用** —— 无需复杂配置，体验流畅的桌面应用。

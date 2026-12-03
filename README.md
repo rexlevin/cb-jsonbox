@@ -2,7 +2,7 @@
 
 ![logo](public/logo-128.png)
 
-[中文](./README_CN.md)
+[简体中文](./README_zh-CN.md)
 
 JSONBox is a JSON formatting tool running on the **Canbox** desktop application platform. Built on Monaco Editor, it provides professional JSON editing, formatting, search & replace, and JSON ↔ YAML / XML conversion capabilities, delivering ultimate efficiency for developers in their daily JSON data processing.
 
@@ -46,7 +46,7 @@ JSONBox is designed for developers who frequently work with JSON, addressing the
 
 Canbox is a lightweight desktop toolset platform where users can install and use various "mini-apps" to enrich their desktop workflow.
 
-> Learn more: [https://rexlevin.github.io/canbox-pages/](https://rexlevin.github.io/canbox-pages/)
+> Learn more: [https://canbox-io.github.io/canbox-pages/](https://canbox-io.github.io/canbox-pages/)
 
 - **Lightweight** — Each mini-app is small in size, install on demand.
 - **Ready to Use** — No complex configuration required, enjoy a smooth desktop experience.
